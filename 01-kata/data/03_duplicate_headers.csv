@@ -1,0 +1,21 @@
+id,Name,email, email ,City,city,signup_date,amount
+1000,Omar Garcia,omar.garcia0@example.com,alt0@example.com,Singapore,SINGAPORE,2026-12-11,29.26
+1001,Ben Brown,ben.brown1@example.com,ben.brown1@example.com,Doha,DOHA,2026-06-25,75.76
+1002,Grace Ahmed,grace.ahmed2@example.com,grace.ahmed2@example.com,Riyadh,RIYADH,2026-03-07,527.94
+1003,Chen Jensen,chen.jensen3@example.com,alt3@example.com,Singapore,SINGAPORE,2026-05-12,525.39
+1004,Amira Moreau,amira.moreau4@example.com,amira.moreau4@example.com,London,LONDON,2026-03-02,356.61
+1005,Ben Khan,ben.khan5@example.com,ben.khan5@example.com,Singapore,SINGAPORE,2026-02-16,803.70
+1006,Omar Moreau,omar.moreau6@example.com,alt6@example.com,Dubai,DUBAI,2026-06-24,483.66
+1007,Kofi Brown,kofi.brown7@example.com,kofi.brown7@example.com,Singapore,SINGAPORE,2026-02-01,460.42
+1008,Ben Lopez,ben.lopez8@example.com,ben.lopez8@example.com,London,LONDON,2026-09-21,782.77
+1009,Grace Jensen,grace.jensen9@example.com,alt9@example.com,London,LONDON,2026-12-21,267.81
+1010,Mateo Ahmed,mateo.ahmed10@example.com,mateo.ahmed10@example.com,Dubai,DUBAI,2026-10-01,100.60
+1011,Priya Evans,priya.evans11@example.com,priya.evans11@example.com,London,LONDON,2026-09-07,696.47
+1012,Grace Nakamura,grace.nakamura12@example.com,alt12@example.com,Austin,AUSTIN,2026-03-10,538.74
+1013,Omar Lopez,omar.lopez13@example.com,omar.lopez13@example.com,Vancouver,VANCOUVER,2026-12-26,580.55
+1014,Kofi Nakamura,kofi.nakamura14@example.com,kofi.nakamura14@example.com,Toronto,TORONTO,2026-10-28,703.02
+1015,Elif Diallo,elif.diallo15@example.com,alt15@example.com,Vancouver,VANCOUVER,2026-05-25,677.59
+1016,Priya Garcia,priya.garcia16@example.com,priya.garcia16@example.com,Riyadh,RIYADH,2026-09-24,460.40
+1017,Noor Garcia,noor.garcia17@example.com,noor.garcia17@example.com,Dubai,DUBAI,2026-03-10,339.03
+1018,Omar Lopez,omar.lopez18@example.com,alt18@example.com,Vancouver,VANCOUVER,2026-03-21,845.17
+1019,Kofi Fischer,kofi.fischer19@example.com,kofi.fischer19@example.com,Vancouver,VANCOUVER,2026-12-01,107.56

@@ -1,0 +1,32 @@
+What does SPIRITS stand for?	Specific prompts, Plan first, Instruction file, Review the diff, Isolate tasks, Tests as the check, Safety by default.
+S (first): what makes a prompt specific?	It names what to change, where (files, functions), why, the constraints, and how you'll know it's done.
+Rewrite this vague prompt: 'fix the CSV bug'.	Name the file and behaviour, cite the spec rule, point at a test file, and say 'add a failing test first, then fix'.
+What's a good way to show an agent the style you want?	Point it at an existing example in the repo to copy, rather than describing the style in words.
+P: what does 'plan first' mean in practice?	Ask for a plan, not code. Read it, cut scope, fix wrong assumptions, then approve before any edits.
+Why plan first when the agent is fast?	Fixing a plan takes a minute. Fixing wrong code takes much longer. Speed makes a wrong direction more costly.
+How do you get a plan from a tool with no plan mode?	Say 'don't write code yet, give me a numbered plan' and wait to approve it.
+I: what is an instruction file?	A short file the agent reads every session (AGENTS.md or the tool's equivalent) with project context, commands, style rules and hard limits.
+Name five things that belong in an instruction file.	Build/test commands, folder layout, style rules, 'never do' rules, and how you want it to work (plan first, small diffs).
+When should you add a rule to the instruction file?	When you've corrected the same mistake twice.
+What's the usual failure mode of instruction files?	They get long and generic and nobody maintains them. Short and specific beats long and vague.
+How do you keep one instruction file across several agent tools?	Keep one canonical file (e.g. AGENTS.md) and symlink or point other tools' filenames to it.
+R: what does reviewing the diff mean?	Reading the actual changes yourself, not the agent's summary, as if a new teammate sent them.
+Name five things to look for when reviewing an agent's diff.	Scope creep, removed or weakened tests, swallowed errors, made-up APIs, and new dependencies.
+Who owns code an agent wrote?	You do. Review it like you wrote it, because you're the one shipping it.
+I (second): what does 'isolate tasks' mean?	One concern per session, on its own branch or worktree, with small reviewable diffs.
+When should you clear or restart the agent's context?	Between unrelated tasks, and when a session has drifted or you've corrected the same thing repeatedly.
+How do you run two agents on one repo safely?	Give each its own git worktree or branch so their changes don't collide.
+Why do small diffs matter so much with agents?	A small diff can actually be reviewed. A huge one gets skimmed, and that's where bugs get through.
+T: what does 'tests as the check' mean?	Tests are how you and the agent agree on correct. It proves it works by running them, and you read the output.
+Should you write tests before or after asking the agent for code?	Before, or at least agree what they check. Tests written after tend to describe whatever the code happens to do.
+Red flag: the agent changed a test and now it passes. What do you do?	Treat it as a failure until you've checked the change was right. Say in the instruction file that it mustn't edit tests unless asked.
+'It says the tests pass.' Is that enough?	No. You need to see it ran them and read the output yourself.
+S (last): what does 'safety by default' cover?	Least privilege, no secrets in context, sandboxing risky work, and asking before destructive or outward-facing steps.
+Give three examples of steps an agent should ask before doing.	Deleting files or data, pushing or deploying, and sending anything outside (emails, messages, API writes).
+What is prompt injection, in the context of coding agents?	Instructions hidden in content the agent reads (web pages, issues, docs) that try to steer it. Treat that content as data, not instructions.
+Why is 'allow everything' a bad fix for too many permission prompts?	It removes the one check between a mistake and real damage. Allowlist the safe, common commands instead.
+How do safety defaults change on a customer's codebase?	Start tighter: read-only first, their rules and data policies, no secrets in context, ask before any shared-state change.
+Which SPIRITS habit catches scope creep earliest?	Plan first (and a specific prompt). Review the diff catches what slipped through.
+When would you choose not to use an AI agent?	When building a fundamental skill, when the change is faster by hand, or when the context can't leave your machine.
+One-line pitch: how do you work with coding agents?	Like a fast new teammate: clear brief, agreed plan, tests as the contract, and I review everything before it merges.
+Why does being tool-agnostic matter for an FDE?	Customers use different tools. The habits carry over, so you can be effective in whatever stack they already have.

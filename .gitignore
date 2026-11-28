@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and local config
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+service-account*.json
+
+# Agent tool local state (keep shared instruction files, ignore personal ones)
+.claude/settings.local.json
+.gemini/tmp/
+.codex/
+
+# Kata output
+01-kata/out/
+*.cleaned.csv
+
+# Anki exports
+*.apkg

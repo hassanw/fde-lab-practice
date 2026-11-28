@@ -1,0 +1,30 @@
+ id , name , email , city , signup_date , amount 
+1000,Ben Moreau,ben.moreau0@example.com,Singapore,2026-06-23,605.69
+
+   
+  1001  ,  Grace Diallo  ,  grace.diallo1@example.com  ,  Doha  ,  2026-05-13  ,  709.67  
+1002,Elif Diallo,elif.diallo2@example.com,Dubai,2026-01-23,787.87
+  1003  ,  Chen Diallo  ,  chen.diallo3@example.com  ,  Singapore  ,  2026-09-11  ,  62.67  
+1004,Farid Haddad,farid.haddad4@example.com,Austin,2026-04-07,335.72
+  1005  ,  Jonas Costa  ,  jonas.costa5@example.com  ,  London  ,  2026-05-25  ,  200.13  
+
+1006,Kofi Diallo,kofi.diallo6@example.com,Austin,2026-08-02,547.53
+  1007  ,  Jonas Nakamura  ,  jonas.nakamura7@example.com  ,  Vancouver  ,  2026-05-13  ,  516.14  
+   
+1008,Dana Haddad,dana.haddad8@example.com,Doha,2026-06-05,327.02
+  1009  ,  Kofi Ahmed  ,  kofi.ahmed9@example.com  ,  Austin  ,  2026-05-04  ,  96.97  
+1010,Chen Lopez,chen.lopez10@example.com,Dubai,2026-09-22,589.29
+
+  1011  ,  Jonas Garcia  ,  jonas.garcia11@example.com  ,  Austin  ,  2026-03-22  ,  651.07  
+1012,Ines Haddad,ines.haddad12@example.com,Dubai,2026-11-12,388.72
+  1013  ,  Priya Garcia  ,  priya.garcia13@example.com  ,  London  ,  2026-03-25  ,  558.64  
+1014,Amira Fischer,amira.fischer14@example.com,Toronto,2026-12-11,819.03
+   
+  1015  ,  Noor Fischer  ,  noor.fischer15@example.com  ,  Vancouver  ,  2026-02-18  ,  195.30  
+
+1016,Kofi Haddad,kofi.haddad16@example.com,Austin,2026-08-11,586.40
+  1017  ,  Kofi Ahmed  ,  kofi.ahmed17@example.com  ,  Doha  ,  2026-07-25  ,  360.62  
+1018,Hugo Khan,hugo.khan18@example.com,Dubai,2026-12-20,611.97
+  1019  ,  Kofi Brown  ,  kofi.brown19@example.com  ,  Riyadh  ,  2026-08-02  ,  309.90  
+
+

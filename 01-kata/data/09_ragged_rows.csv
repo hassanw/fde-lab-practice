@@ -1,0 +1,21 @@
+id,name,email,city,signup_date,amount
+1000,Ines Garcia,ines.garcia0@example.com,Doha,2026-04-22,658.05
+1001,Chen Ito,chen.ito1@example.com,Doha
+1002,Noor Lopez,noor.lopez2@example.com,Doha,2026-01-14,421.69
+1003,Ines Costa,ines.costa3@example.com,Singapore,2026-11-20,103.70
+1004,Priya Jensen,priya.jensen4@example.com,London,2026-01-14,48.34,extra,stuff
+1005,Kofi Garcia,kofi.garcia5@example.com,Singapore,2026-04-21,450.55
+1006,Kofi Ahmed,kofi.ahmed6@example.com,London,2026-02-06,252.54
+1007,Mateo Khan,mateo.khan7@example.com,Toronto
+1008,Noor Ahmed,noor.ahmed8@example.com,Austin,2026-10-23,697.36
+1009,Hugo Haddad,hugo.haddad9@example.com,London,2026-02-09,49.20
+1010,Lena Jensen,lena.jensen10@example.com,Singapore,2026-03-02,660.22,extra,stuff
+1011,Hugo Costa,hugo.costa11@example.com,Toronto,2026-05-10,765.48
+1012,Priya Costa,priya.costa12@example.com,Vancouver,2026-04-12,461.20
+1013,Elif Lopez,elif.lopez13@example.com,Doha
+1014,Farid Costa,farid.costa14@example.com,Dubai,2026-11-24,16.51
+1015,Dana Diallo,dana.diallo15@example.com,Riyadh,2026-01-20,384.42
+1016,Grace Evans,grace.evans16@example.com,Toronto,2026-09-25,457.88,extra,stuff
+1017,Ben Garcia,ben.garcia17@example.com,Vancouver,2026-10-21,304.16
+1018,Mateo Nakamura,mateo.nakamura18@example.com,Riyadh,2026-09-02,97.99
+1019,Jonas Haddad,jonas.haddad19@example.com,Singapore
